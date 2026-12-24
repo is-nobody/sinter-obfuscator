@@ -1,6 +1,6 @@
 // source/core/kdf.h
-// Implementation of KDF for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of KDF for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #ifndef KDF_H

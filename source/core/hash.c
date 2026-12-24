@@ -1,6 +1,6 @@
 // source/core/hash.c
-// Implementation of Hash for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of Hash for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #include "hash.h"

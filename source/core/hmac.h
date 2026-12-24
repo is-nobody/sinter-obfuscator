@@ -1,6 +1,6 @@
 // source/core/hmac.h
-// Implementation of HMAC for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of HMAC for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #ifndef HMAC_H

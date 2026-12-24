@@ -1,6 +1,6 @@
 // source/core/keygen.c
-// Implementation of Key Generation for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of Key Generation for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #include <string.h>
@@ -108,7 +108,7 @@ void keygen_expand(const uint8_t *master_key, size_t key_len,
         // short keys (<32 bytes) are expanded to 32 bytes via hmac with a fixed salt.
         // this prevents weak-key attacks from short user passwords while maintaining determinism.
         // the fixed salt ensures the same short key always produces the same expanded key.
-        uint8_t salt[] = "apex-key-expansion-salt-v1";
+        uint8_t salt[] = "sinter-key-expansion-salt-v1";
         hmac_compute(master_key, key_len, salt, sizeof(salt) - 1, key256);
     }
     

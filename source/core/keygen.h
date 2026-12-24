@@ -1,6 +1,6 @@
 // source/core/keygen.h
-// Implementation of Key Generation for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of Key Generation for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #ifndef KEYGEN_H

@@ -1,6 +1,6 @@
 // source/core/encrypt_decrypt.h
-// Implementation of Encrypt/Decrypt for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of Encrypt/Decrypt for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #ifndef ENCRYPT_DECRYPT_H

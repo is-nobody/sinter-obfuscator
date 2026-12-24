@@ -1,6 +1,6 @@
 // source/core/cipher_ops.c
-// Implementation of Cipher Operations for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of Cipher Operations for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #include "cipher_ops.h"

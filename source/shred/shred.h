@@ -1,6 +1,6 @@
 // source/shred/shred.h
-// Implementation of Secure File Deletion for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of Secure File Deletion for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #ifndef SHRED_H

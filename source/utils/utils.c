@@ -1,6 +1,6 @@
 // source/utils/utils.c
-// Implementation of Utils for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of Utils for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #include <stdio.h>

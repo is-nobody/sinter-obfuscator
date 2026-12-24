@@ -1,6 +1,6 @@
 // source/cli/args.h
-// Implementation of CLI Arguments for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of CLI Arguments for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #ifndef ARGS_H

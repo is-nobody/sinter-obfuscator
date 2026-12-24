@@ -1,6 +1,6 @@
 // source/core/sbox.h
-// Implementation of Sbox for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of Sbox for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #ifndef SBOX_H

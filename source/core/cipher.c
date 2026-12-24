@@ -1,6 +1,6 @@
 // source/core/cipher.c
-// Implementation of Cipher for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of Cipher for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #include <string.h>

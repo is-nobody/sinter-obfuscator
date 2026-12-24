@@ -1,6 +1,6 @@
 // source/core/crypto_context.h
-// Implementation of Crypto Context for Apex Obfuscator
-// https://github.com/is-nobody/apex-obfuscator
+// Implementation of Crypto Context for Sinter Obfuscator
+// https://github.com/is-nobody/sinter-obfuscator
 // MIT license
 
 #ifndef CRYPTO_CONTEXT_H

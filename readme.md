@@ -2,19 +2,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="resources/logo.png">
     <source media="(prefers-color-scheme: light)" srcset="resources/logo-dark.png">
-    <img alt="Apex" src="resources/logo.png" width="75%">
+    <img alt="Sinter" src="resources/logo.png" width="75%">
   </picture>
 </div>
 
 ---
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Apex Obfuscator Version](https://img.shields.io/badge/Apex_Cipher-26.08-blue)](https://github.com/is-nobody/apex-obfuscator)
+[![Sinter Obfuscator Version](https://img.shields.io/badge/Sinter_Cipher-26.08-blue)](https://github.com/is-nobody/sinter-obfuscator)
 ![Available](https://img.shields.io/badge/Available-Windows%20%7C%20macOS%20%7C%20Linux-red)
 
-This is the official repository for [Apex](https://github.com/is-nobody/apex-obfuscator) Cipher.
+This is the official repository for [Sinter](https://github.com/is-nobody/sinter-obfuscator) Cipher.
 
-## Why Apex Obfuscator?
+## Why Sinter Obfuscator?
 - **Minimal & Lightweight:** Pure C implementation with zero external dependencies and minimal codebase.
 
 - **Authenticated Encryption:** HMAC-SHA256 integrity verification detects any tampering or corruption.
@@ -24,11 +24,11 @@ This is the official repository for [Apex](https://github.com/is-nobody/apex-obf
 - **Memory Safe:** Secure zeroization wipes sensitive keys and data immediately after use.
 
 ## Quick Start
-### Install Apex Obfuscator
+### Install Sinter Obfuscator
 1. Clone the repository:
 ```bash
-git clone https://github.com/is-nobody/apex-obfuscator.git
-cd apex-obfuscator
+git clone https://github.com/is-nobody/sinter-obfuscator.git
+cd sinter-obfuscator
 ```
 
 2. Build the project:
@@ -41,14 +41,14 @@ cmake --build build/ --parallel
 Use the `encode` and `decode` arguments:
 
 ```bash
-none@root:~$ apex-obfuscator encode main.c mykey123
+none@root:~$ sinter-obfuscator encode main.c mykey123
 Warning: Key is only 8 bytes. Use at least 32 bytes.
 Short keys will be expanded via HMAC, but this reduces entropy.
 Key: 6d796b6579313233 (8 bytes)
 Progress: 100.0% (6123 / 6123 bytes)
 Successfully encrypted: main.enc
 
-none@root:~$ apex-obfuscator decode main.enc mykey123
+none@root:~$ sinter-obfuscator decode main.enc mykey123
 Key: 6d796b6579313233 (8 bytes)
 Progress: 100.0% (6123 / 6123 bytes)
 Successfully decrypted: main.dec
@@ -80,14 +80,14 @@ Successfully decrypted: main.dec
 | Memory Dump / Cold Boot | Secure zeroization via `volatile` pointers, keys wiped after use |
 
 ## Getting Help
-See [Issues](https://github.com/is-nobody/apex-obfuscator/issues) for bug reports and feature requests.
+See [Issues](https://github.com/is-nobody/sinter-obfuscator/issues) for bug reports and feature requests.
 
 ## Contributing
-Apex Obfuscator is created and maintained by one person, but contributions are welcome!
+Sinter Obfuscator is created and maintained by one person, but contributions are welcome!
 
 Please see [contributing](contributing.md) and remember about [Code of Conduct](code_of_conduct.md)
 
 ## License
-Apex Obfuscator is distributed under the terms of the **MIT license**.
+Sinter Obfuscator is distributed under the terms of the **MIT license**.
 
 See [license](license) for details.
